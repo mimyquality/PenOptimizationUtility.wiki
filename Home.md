@@ -16,8 +16,8 @@ Pen Optimization UtilityはQvPenの最適化ちょい足しを主目的とした
 
 ## ライセンス
 
-[LICENSE](../blob/main/Packages/com.mimylab.penoptimizationutility/LICENSE)
+[LICENSE](../blob/main/Packages/com.mimylab.penoptimizationutility/LICENSE.md)
 
 ## 更新履歴
 
-[CHANGELOG](../blob/main/Packages/com.mimylab.penoptimizationutility/CHANGELOG)
+[CHANGELOG](../blob/main/Packages/com.mimylab.penoptimizationutility/CHANGELOG.md)

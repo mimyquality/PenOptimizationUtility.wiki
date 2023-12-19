@@ -10,7 +10,7 @@ VCC(VRChat Creator Companion)をインストール済みの場合、以下の**�
 
 [VPM CLI](https://vcc.docs.vrchat.com/vpm/cli/)を使用してインポートする場合、コマンドラインを開き以下のコマンドを入力してください。
 
-```
+```text
 vpm add repo https://vpm.mimylab.com/index.json
 ```
 
